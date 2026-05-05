@@ -1,0 +1,268 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+/* =========================
+   GLOBAL CSS
+========================= */
+.container {
+  max-width: 1140px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+.row::after {
+  content: "";
+  display: block;
+  clear: both;
+}
+
+.col-md-6 {
+  width: 50%;
+  float: left;
+}
+
+.col-md-12 {
+  width: 100%;
+  float: left;
+}
+
+.col-md-4 {
+  width: 33.33%;
+  float: left;
+}
+
+/* =========================
+   HEADER SECTION
+========================= */
+.header-section {
+  width: 100%;
+  float: left;
+  background: #f6f9f9;
+}
+
+.logo {
+  padding: 15px 0;
+}
+
+.nav {
+  padding: 24px 0;
+  text-align: right;
+}
+
+.nav ul li {
+  list-style: none;
+  display: inline-block;
+  font-size: 18px;
+  margin-left: 20px;
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+.nav ul li a {
+  text-decoration: none;
+  color: #000;
+  transition: 0.3s;
+}
+
+.nav ul li a:hover {
+  color: #08f500;
+}
+
+/* =========================
+   BANNER SECTION
+========================= */
+.banner-section {
+  width: 100%;
+  float: left;
+  background: url(../image/222.jpeg) center top no-repeat;
+  background-size: cover;
+  padding: 80px 0 40px;
+}
+
+.banner-inner {
+  text-align: center;
+  padding: 80px 0;
+}
+
+.banner-inner h1 {
+  font-size: 80px;
+  font-weight: 600;
+  color: azure;
+  text-transform: uppercase;
+  transition: 0.3s;
+}
+
+.banner-inner h1:hover {
+  color: red;
+  transform: scale(1.02);
+}
+
+.divider {
+  width: 40%;
+  height: 2px;
+  margin: 25px auto;
+  background: blue;
+}
+
+.banner-inner p {
+  font-size: 16px;
+  color: #f6f9f9;
+  margin-bottom: 25px;
+}
+
+.btn-info {
+  border: 3px solid blue;
+  font-size: 16px;
+  padding: 15px 35px;
+  display: inline-block;
+  color: #f6f9f9;
+  border-radius: 2px;
+  transition: 0.3s;
+  text-decoration: none;
+  font-weight: 900;
+}
+
+.btn-info:hover {
+  color: red;
+  background: blue;
+}
+
+/* =========================
+   SIMPLE SECTION
+========================= */
+.simple-section {
+  width: 100%;
+  float: left;
+  padding: 80px 0;
+  background: #f6f9f7;
+  text-align: center;
+}
+
+.simple-section h2 {
+  font-size: 40px;
+  margin-bottom: 25px;
+  transition: 0.3s;
+}
+
+.simple-section h2:hover {
+  color: #1fdada;
+}
+
+/* =========================
+   FEATURE SECTION
+========================= */
+.feature-section {
+  width: 100%;
+  float: left;
+  padding: 80px 0;
+  text-align: center;
+}
+
+/* =========================
+   PORTFOLIO
+========================= */
+.footer-section {
+  width: 100%;
+  float: left;
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+    url("../image/foot.jpeg") no-repeat center;
+  background-size: cover;
+  padding: 80px 0;
+  min-height: 300px;
+  color: white;
+}
+.portfolio-section h1 {
+  text-align: center;
+}
+.portfolio-section p {
+  text-align: center;
+}
+/* =========================
+   FOOTER / FORM SECTION
+========================= */
+.footer-section {
+  background: url("../image/foot.jpeg") no-repeat center;
+  background-size: cover;
+  padding: 80px 0;
+  min-height: 300px;
+  color: white;
+}
+
+/* ⭐ FORM HEADING CENTER (YOUR REQUEST FIX) */
+.footer-inner h1,
+.footer-inner h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* optional paragraph center */
+.footer-inner p {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #d6cbcb;
+}
+
+/* FORM */
+.form-control {
+  width: 50%;
+  display: block;
+  margin: 0 auto 15px;
+  padding: 12px;
+  border: 1px solid #555;
+  background: transparent;
+  color: white;
+}
+
+.form-control::placeholder {
+  color: #aaa;
+}
+
+textarea.form-control {
+  height: 120px;
+  resize: none;
+}
+
+/* BUTTON */
+.btn-send {
+  display: block;
+  margin: 0 auto;
+  padding: 10px 25px;
+  border: none;
+  background: #00bcd4;
+  color: white;
+  cursor: pointer;
+}
+
+.btn-send:hover {
+  background: #0097a7;
+}
+
+/* =========================
+   FOOTER BOTTOM
+========================= */
+.footer-bottom-bar {
+  background: #f1f1f1;
+  padding: 15px 0;
+  text-align: center;
+  color: rgb(212, 203, 203);
+}
+
+.social-icons a {
+  display: inline-block;
+  width: 35px;
+  height: 35px;
+  line-height: 35px;
+  background: #06df47;
+  color: #000;
+  margin: 0 5px;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  background: #10da09;
+}
